@@ -572,7 +572,18 @@
             </div>
           </div>
         </div>
-        <form class="contact-form" action="https://formspree.io/f/placeholder" method="POST">
+        <!-- CONTACT FORM — OWNER TODO
+             Create a free form at https://formspree.io, then set
+             FORMSPREE_ENDPOINT at the top of the "Contact form" section in
+             app.js to your endpoint URL, e.g. 'https://formspree.io/f/abcdwxyz'.
+             Until it is configured, app.js keeps this form fail-safe:
+             submitting shows a clear call/email notice and nothing is sent. -->
+        <form class="contact-form" method="POST">
+          <noscript>
+            <p style="background:#fff3cd;border:1px solid #ffc107;padding:12px 16px;border-radius:8px;font-size:14px;margin-bottom:16px;">
+              📞 The online form needs JavaScript. Please call <a href="tel:02087654321">020 8765 4321</a> or email <a href="mailto:info@croydonplumbing.co.uk">info@croydonplumbing.co.uk</a>.
+            </p>
+          </noscript>
           <div class="form-row">
             <div class="form-group">
               <label for="name">Full Name</label>
